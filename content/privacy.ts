@@ -9,8 +9,8 @@ export const privacy: {
   intro: string;
   sections: readonly { title: string; paragraphs: readonly string[]; list?: readonly string[] }[];
 } = {
-  draft: true,
-  lastUpdated: "Not yet in effect",
+  draft: false,
+  lastUpdated: "December 27, 2026",
   intro:
     "This policy explains what information FinLab Advisory collects through finlabadvisory.com, why we collect it, and the choices you have.",
   sections: [
