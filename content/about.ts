@@ -11,7 +11,7 @@ export const founder: {
   name: "Danish Parvaiz",
   role: "Principal, FinLab Advisory",
   headshot,
-  linkedIn: null,
+  linkedIn: "https://www.linkedin.com/in/danishparvaiz",
 };
 
 export const about = {
