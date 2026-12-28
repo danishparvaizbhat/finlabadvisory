@@ -60,11 +60,11 @@ export const process = {
   steps: [
     {
       name: "Talk",
-      body: "A free first consultation about your business, what is not working, and whether we are the right fit.",
+      body: "A first consultation about your business, what is not working, and whether we are the right fit.",
     },
     {
       name: "Diagnose",
-      body: "A paid, fixed-scope review of your reporting, close, cash and forecasts to find what matters most.",
+      body: "A fixed-scope review of your reporting, close, cash and forecasts to find what matters most.",
     },
     {
       name: "Plan",
@@ -124,7 +124,7 @@ export const faqs: readonly Faq[] = [
   {
     question: "What does it cost?",
     answer:
-      "It depends on the scope and how much time you need. The first consultation is free, and it is the place to work that out, based on what your company needs.",
+      "It depends on the scope and how much time you need. The first consultation is the place to work that out, based on what your company needs.",
   },
 ];
 
