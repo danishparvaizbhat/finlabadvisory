@@ -27,7 +27,7 @@ export const pages = {
     path: "/",
     title: "Fractional CFO for Canada and the USA",
     description: site.description,
-    ogTitle: "Senior finance leadership, without the full-time hire",
+    ogTitle: "Senior finance & accounting leadership",
   },
   services: {
     path: "/services",
