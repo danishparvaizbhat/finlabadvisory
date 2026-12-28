@@ -8,8 +8,8 @@ const requests = new Map<string, number[]>();
 
 /**
  * Sliding-window limit held in memory. Each server instance keeps its own count,
- * so on Vercel this slows abuse but doesn't fully stop it. For a hard limit,
- * replace this function with a shared store such as Upstash Redis.
+ * so on Cloudflare this slows abuse but doesn't fully stop it. For a hard limit,
+ * replace this function with a shared store such as a Durable Object.
  */
 export function isRateLimited(key: string, now = Date.now()): boolean {
   const recent = (requests.get(key) ?? []).filter((time) => now - time < WINDOW_MS);

@@ -77,26 +77,46 @@ After legal review, update the wording in `content/privacy.ts`, set `lastUpdated
 
 ### Contact form protection
 
-The form has a hidden bot-trap field and allows five messages per 10 minutes from one IP address. That count is held in memory by each server instance, so on Vercel it slows abuse but does not fully stop it. For a hard limit, replace `lib/rate-limit.ts` with a shared store such as Upstash Redis.
+The form has a hidden bot-trap field and allows five messages per 10 minutes from one IP address. That count is held in memory by each server instance, so on Cloudflare it slows abuse but does not fully stop it. For a hard limit, replace `lib/rate-limit.ts` with a shared store such as a Durable Object.
 
-## Deploy to Vercel
+## Deploy to Cloudflare Workers
 
-1. Put the project in a private GitHub repository.
-2. In Vercel, choose **Add New > Project** and import it. Keep the detected Next.js settings.
-3. Add the four environment variables under **Settings > Environment Variables**.
-4. Deploy, then send a real test message through the form.
+The site runs on Cloudflare Workers through the [OpenNext adapter](https://opennext.js.org/cloudflare). Settings are in `wrangler.jsonc` and `open-next.config.ts`.
 
-Check that your Vercel plan allows commercial use.
+1. In the Cloudflare dashboard, open **Workers & Pages**, choose **Create application** and connect this GitHub repository.
+2. Use these settings:
 
-## Connect the Cloudflare domain
+   | Setting | Value |
+   | --- | --- |
+   | Name | `finlabadvisory` (must match `name` in `wrangler.jsonc`) |
+   | Production branch | `main` |
+   | Build command | `npx opennextjs-cloudflare build` |
+   | Deploy command | `npx opennextjs-cloudflare deploy` |
+
+3. Save and deploy. Every push to `main` then deploys automatically.
+
+### Variables
+
+- `NEXT_PUBLIC_BOOKING_URL` is needed while building: **Settings > Build > Build variables and secrets**.
+- `RESEND_API_KEY`, `CONTACT_TO_EMAIL` and `CONTACT_FROM_EMAIL` are needed while running: **Settings > Variables and Secrets**. Save the API key as a secret.
+
+Then send a real test message through the form.
+
+### Test in the Cloudflare runtime
+
+`npm run cf:preview` builds the site and runs it locally the way Cloudflare does. To test email settings there, put them in `.dev.vars`, which Git ignores. OpenNext does not guarantee Windows support, so if this fails, rely on Cloudflare's own build.
+
+### Limits
+
+The free Workers plan allows little processing time per request. If visitors see error 1102, move to the paid plan. Resizing images uses Cloudflare Images, which has its own allowance.
+
+## Connect the domain
 
 Before you start, note your existing DNS records, especially `MX` and `TXT`. They run your email, so don't delete them.
 
-1. In Vercel, open **Settings > Domains** and add `finlabadvisory.com` and `www.finlabadvisory.com`.
-2. Make `finlabadvisory.com` the primary domain and redirect `www` to it. The site's canonical addresses use the version without `www`.
-3. In Cloudflare, open **DNS > Records** and add exactly the records Vercel shows you. Replace only old `A`, `AAAA` or `CNAME` records for the same two names.
-4. Set the proxy status of both records to **DNS only** (grey cloud). Vercel handles certificates, and the contact form's limit needs each visitor's real IP address.
-5. Wait until Vercel shows both domains as valid, then open the site on both addresses.
+1. Open the Worker, then **Settings > Domains & Routes**, and add `finlabadvisory.com` as a custom domain. Cloudflare creates the DNS record and certificate. If an old website record exists for that exact name, remove that record first.
+2. Redirect `www.finlabadvisory.com` to `https://finlabadvisory.com` with a redirect rule. The site's canonical addresses use the version without `www`.
+3. Open both addresses to check them, then send yourself an email to confirm that email still works.
 
 ### Verify the domain in Resend
 

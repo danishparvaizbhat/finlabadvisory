@@ -12,6 +12,7 @@ import {
 } from "react";
 import { sendContactMessage, type ContactState } from "@/app/contact/actions";
 import { contact, helpTopics } from "@/content/contact";
+import { pages } from "@/content/site";
 import {
   contactFields,
   HONEYPOT,
@@ -54,7 +55,9 @@ function Field({
 }
 
 export function ContactForm() {
-  const [state, action, pending] = useActionState(sendContactMessage, idle);
+  // The permalink gives the form a fixed key. Without it, the prerendered key differs from the
+  // one made in the Cloudflare runtime, and visitors without JavaScript would see no result.
+  const [state, action, pending] = useActionState(sendContactMessage, idle, pages.contact.path);
   // Client-side errors, until the next server response replaces them.
   const [clientErrors, setClientErrors] = useState<FieldErrors | null>(null);
   const form = useRef<HTMLFormElement>(null);

@@ -18,8 +18,8 @@ export type ContactState =
 
 async function clientAddress(): Promise<string> {
   const list = await headers();
-  // Vercel sets x-real-ip itself, so visitors can’t forge it there.
-  return list.get("x-real-ip") ?? list.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "unknown";
+  // Cloudflare sets cf-connecting-ip itself, so visitors can't forge it there.
+  return list.get("cf-connecting-ip") ?? list.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "unknown";
 }
 
 export async function sendContactMessage(_previous: ContactState, formData: FormData): Promise<ContactState> {
