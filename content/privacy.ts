@@ -39,14 +39,14 @@ export const privacy: {
     {
       title: "Service providers",
       paragraphs: [
-        "We use service providers to run this website and deliver messages: Cloudflare for hosting and Resend for email delivery. They may process information outside Canada, where it is subject to the laws of that country.",
-        "Our booking page is provided by Google Calendar. If you use it, Google’s own privacy policy applies.",
+        "We use service providers to run this website and handle messages: Cloudflare for hosting and email forwarding, Resend for email delivery, and Google for our email inbox and calendar. They may process and store information outside Canada, where it is subject to the laws of that country.",
+        "Our booking page is provided by Google Calendar. If you book a time, we receive the details you enter there, and Google’s own privacy policy also applies.",
       ],
     },
     {
       title: "How long we keep it",
       paragraphs: [
-        "We keep enquiries only as long as we need them to respond and to meet legal and business requirements.",
+        "If you do not become a client, we delete your enquiry and booking details within 12 months of our last contact with you, unless the law requires us to keep them longer. If you become a client, we keep them with your client records.",
       ],
     },
     {
@@ -58,7 +58,7 @@ export const privacy: {
     {
       title: "Contact",
       paragraphs: [
-        "For privacy questions, use the contact form on this website.",
+        "Danish Parvaiz, Principal, is responsible for privacy at FinLab Advisory. For privacy questions or requests, email danish@finlabadvisory.com.",
       ],
     },
   ],
