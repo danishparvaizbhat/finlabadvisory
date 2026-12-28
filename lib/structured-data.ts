@@ -50,7 +50,7 @@ export const person = {
   url: `${site.url}/about`,
   worksFor: { "@type": "ProfessionalService", "@id": businessId, name: site.name },
   alumniOf: { "@type": "CollegeOrUniversity", name: "University of Kent" },
-  hasCredential: ["CMA", "MBA, University of Kent", "IFRS Diploma (EY/ACCA)"].map((name) => ({
+  hasCredential: ["CMA (IMA USA)", "MBA, University of Kent", "IFRS Diploma (EY/ACCA)"].map((name) => ({
     "@type": "EducationalOccupationalCredential",
     name,
   })),

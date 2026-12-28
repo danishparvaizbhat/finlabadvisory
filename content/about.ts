@@ -36,7 +36,7 @@ export const about = {
   credentials: {
     title: "Credentials",
     items: [
-      { name: "CMA", detail: "Professional designation" },
+      { name: "CMA (IMA USA)", detail: "Certified Management Accountant" },
       { name: "MBA", detail: "University of Kent" },
       { name: "IFRS Diploma", detail: "EY/ACCA" },
     ],
