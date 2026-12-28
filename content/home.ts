@@ -36,7 +36,7 @@ export const servicesIntro = {
 
 export const aiInFinance = {
   title: "AI in finance, put to work carefully",
-  body: "AI tools can take on much of the repetitive work in accounting and reporting. We help you choose where to use them, connect them to the systems you already run, and keep the numbers reliable.",
+  body: "AI tools can take on much of the repetitive work in accounting and reporting. We help you choose where to use them, plan how they connect to the systems you already run, and keep the numbers reliable.",
   areas: [
     {
       name: "Transformation",
@@ -44,7 +44,7 @@ export const aiInFinance = {
     },
     {
       name: "Integration",
-      body: "Connect AI tools with your ERP, bank, payroll and other finance data, so people stop re-keying between systems.",
+      body: "Plan and oversee how AI tools connect with your ERP, bank, payroll and other finance data, working with your IT team or vendor.",
     },
     {
       name: "ERP reporting and accounting",
@@ -115,7 +115,7 @@ export const faqs: readonly Faq[] = [
   {
     question: "Do you work on site or remotely?",
     answer:
-      "Both. The practice is based in Oakville, Ontario. It serves companies across the Greater Toronto Area and works remotely with clients elsewhere.",
+      "Mainly remotely, with on-site visits by arrangement. The practice is based in Oakville, Ontario, and serves companies across the Greater Toronto Area and remote clients elsewhere.",
   },
   {
     question: "Do you provide audits, tax filing or investment advice?",

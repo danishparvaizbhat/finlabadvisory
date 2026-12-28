@@ -46,7 +46,7 @@ export const about = {
     body: "Danish has worked with finance systems from both sides: putting them in, and relying on them to close the books and report.",
     groups: [
       {
-        name: "ERP and accounting systems",
+        name: "ERP and accounting systems worked with",
         tools: ["SAP", "Oracle ERP", "NetSuite", "Microsoft Dynamics", "QuickBooks", "Sage"],
         work: [
           "Led and co-led ERP implementations",

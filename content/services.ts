@@ -88,7 +88,7 @@ export const services: readonly Service[] = [
     deliverables: [
       "Close calendar and checklist",
       "Reconciliation and review templates",
-      "Monthly financial statements for management",
+      "Review of monthly management financial statements",
       "Documented finance procedures",
     ],
   },
@@ -100,15 +100,15 @@ export const services: readonly Service[] = [
       "Companies facing a first audit, a change in reporting framework, or a list of issues from the last one.",
     included: [
       "A readiness review ahead of your external audit",
-      "Accounting position papers for complex areas",
+      "Support with accounting positions in complex areas",
       "IFRS technical support and disclosure preparation",
       "Coordination with your external auditors",
     ],
     deliverables: [
       "Readiness gap list and plan",
       "Audit file and supporting schedules",
-      "Accounting position papers",
-      "Draft financial statement notes",
+      "Support with accounting position papers",
+      "Support with financial statement notes",
     ],
   },
   {
@@ -126,7 +126,7 @@ export const services: readonly Service[] = [
     deliverables: [
       "13-week cash flow forecast",
       "Working capital action plan",
-      "Weekly cash report",
+      "Cash report template and regular review",
     ],
   },
   {
@@ -137,7 +137,7 @@ export const services: readonly Service[] = [
       "Companies whose finance team spends its time re-keying, matching and formatting, or that own an ERP but still run reporting from spreadsheets.",
     included: [
       "Finance transformation: a review of where AI helps, where it doesn’t, and what to fix first",
-      "Integration: connecting AI tools with your ERP, bank, payroll and other finance data",
+      "Integration: planning and overseeing how AI tools connect with your ERP, bank, payroll and other finance data, working with your IT team or vendor",
       "ERP reporting: management reports, variance analysis and first-draft commentary",
       "ERP accounting: transaction coding, reconciliations and exception checks",
       "Review steps, access rules and training for the finance team",
@@ -145,7 +145,7 @@ export const services: readonly Service[] = [
     deliverables: [
       "AI readiness review and roadmap",
       "Integration and data plan",
-      "Pilot on one finance process",
+      "Pilot plan for one finance process",
       "ERP reporting pack",
       "AI use and review policy for finance",
     ],
