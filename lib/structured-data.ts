@@ -2,6 +2,7 @@ import { founder } from "@/content/about";
 import { faqs, industries } from "@/content/home";
 import { services } from "@/content/services";
 import { site } from "@/content/site";
+import { previewImagePath } from "@/lib/metadata";
 
 // Only facts from the business brief belong here.
 const businessId = `${site.url}/#business`;
@@ -22,7 +23,7 @@ export const professionalService = {
   url: site.url,
   description: site.description,
   logo: `${site.url}/logo.png`,
-  image: `${site.url}/og/home`,
+  image: `${site.url}${previewImagePath("home")}`,
   address,
   areaServed: ["Canada", "United States"].map((name) => ({ "@type": "Country", name })),
   founder: { "@id": personId },

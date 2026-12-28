@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { pages, site, type PageKey } from "@/content/site";
 
+/** Address of a link preview picture. The version makes other sites fetch a changed picture. */
+export const previewImagePath = (slug: string) => `/og/${slug}-${site.previewVersion}`;
+
 export function buildMetadata({
   path,
   title,
@@ -11,12 +14,12 @@ export function buildMetadata({
   path: string;
   title: string;
   description: string;
-  /** Last segment of the social image address, /og/<image>. */
+  /** Page key or article slug that the social image belongs to. */
   image: string;
   article?: { publishedTime: string };
 }): Metadata {
   const fullTitle = `${title} | ${site.name}`;
-  const images = [{ url: `/og/${image}`, width: 1200, height: 630, alt: fullTitle }];
+  const images = [{ url: previewImagePath(image), width: 1200, height: 630, alt: fullTitle }];
   return {
     title: { absolute: fullTitle },
     description,

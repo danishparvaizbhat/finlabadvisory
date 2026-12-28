@@ -9,6 +9,8 @@ export const site = {
   location: "Based in Oakville, Ontario",
   /** Shown only on the link preview picture (LinkedIn and other apps). */
   previewLocation: "Based in the GTA",
+  /** Raise this (v3, v4...) when the preview pictures change: LinkedIn keeps old pictures by address. */
+  previewVersion: "v2",
   serviceArea: "Serving Canada, USA and remote clients",
 } as const;
 
@@ -23,7 +25,7 @@ export const mainNav: readonly NavItem[] = [
 
 export const legalNav: readonly NavItem[] = [{ label: "Privacy policy", href: "/privacy" }];
 
-/** Page titles and descriptions. Each key also gets a social image at /og/<key>. */
+/** Page titles and descriptions. Each key also gets a social image, see previewImagePath in lib/metadata.ts. */
 export const pages = {
   home: {
     path: "/",

@@ -14,11 +14,13 @@ const titles = new Map<string, string>([
 ]);
 
 export function generateStaticParams() {
-  return [...titles.keys()].map((slug) => ({ slug }));
+  // The plain address stays available for links shared before versions were added.
+  return [...titles.keys()].flatMap((slug) => [{ slug }, { slug: `${slug}-${site.previewVersion}` }]);
 }
 
 export async function GET(_request: Request, { params }: { params: Promise<{ slug: string }> }) {
-  const title = titles.get((await params).slug);
+  const { slug } = await params;
+  const title = titles.get(slug) ?? titles.get(slug.replace(new RegExp(`-${site.previewVersion}$`), ""));
   if (!title) return new Response("Not found", { status: 404 });
   const font = await readFile(join(process.cwd(), "assets/archivo-latin-600-normal.woff"));
   const mark = await readFile(join(process.cwd(), "assets/logo-mark.png"), "base64");
