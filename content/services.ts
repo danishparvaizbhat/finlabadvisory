@@ -88,7 +88,7 @@ export const services: readonly Service[] = [
     deliverables: [
       "Close calendar and checklist",
       "Reconciliation and review templates",
-      "Review of monthly management financial statements",
+      "Oversight of monthly management reporting",
       "Documented finance procedures",
     ],
   },
