@@ -45,7 +45,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ slu
         <div style={{ display: "flex", marginTop: 36, fontSize: 68, lineHeight: 1.1, letterSpacing: -1.5, maxWidth: 1000 }}>
           {title}
         </div>
-        <div style={{ display: "flex", marginTop: 26, fontSize: 28, color: brand.mutedOnDark }}>{site.location}</div>
+        <div style={{ display: "flex", marginTop: 26, fontSize: 28, color: brand.mutedOnDark }}>{site.previewLocation}</div>
         <svg width="1200" height="190" viewBox="0 0 1200 190" style={{ position: "absolute", left: 0, bottom: 0 }}>
           {[34, 44, 40, 54, 50, 64, 60, 74, 70, 84, 80, 96, 104, 112, 122, 130, 142, 152].map((height, i) => (
             <rect key={i} x={20 + i * 66} y={190 - height} width="30" height={height} fill={brand.borderOnDark} />

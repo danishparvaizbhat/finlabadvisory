@@ -7,6 +7,8 @@ export const site = {
   locality: "Oakville",
   region: "Ontario",
   location: "Based in Oakville, Ontario",
+  /** Shown only on the link preview picture (LinkedIn and other apps). */
+  previewLocation: "Based in the GTA",
   serviceArea: "Serving Canada, USA and remote clients",
 } as const;
 
