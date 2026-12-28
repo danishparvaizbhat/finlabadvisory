@@ -1,0 +1,176 @@
+@import "tailwindcss";
+
+/*
+ * Brand tokens. This is the only stylesheet that holds colour values.
+ * lib/brand.ts mirrors a few of them for generated images, which can't read CSS.
+ */
+@theme static {
+  --color-*: initial;
+
+  --color-primary: #15484b;
+  --color-primary-dark: #062e30;
+  --color-primary-foreground: #ffffff;
+  --color-accent: #1c7a7a;
+  --color-accent-foreground: #ffffff;
+  --color-accent-on-dark: #5eead4;
+  --color-background: #f8fafc;
+  --color-surface: #ffffff;
+  --color-text: #334155;
+  --color-muted: #526277;
+  --color-muted-on-dark: #c9dbdb;
+  --color-border: #e2e8f0;
+  --color-border-on-dark: #2a5557;
+  --color-input-border: #64748b;
+  --color-error: #b42318;
+
+  --font-sans: var(--font-source-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+
+  --text-display: clamp(2.375rem, 1.35rem + 4.3vw, 4.5rem);
+  --text-display--line-height: 1.04;
+  --text-title: clamp(1.75rem, 1.35rem + 1.7vw, 2.75rem);
+  --text-title--line-height: 1.12;
+}
+
+@layer base {
+  html {
+    background: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    font-size: 106.25%;
+    line-height: 1.6;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  h1,
+  h2,
+  h3 {
+    color: var(--color-primary);
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  .on-dark :focus-visible {
+    outline-color: var(--color-accent-on-dark);
+  }
+
+  .on-dark :is(h1, h2, h3) {
+    color: var(--color-primary-foreground);
+  }
+
+  ::selection {
+    background: var(--color-primary);
+    color: var(--color-primary-foreground);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+}
+
+@utility shell {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 3rem);
+}
+
+@utility section {
+  padding-block: clamp(4rem, 9vw, 8rem);
+}
+
+@utility text-link {
+  color: var(--color-accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+
+  &:hover {
+    text-decoration-thickness: 2px;
+  }
+}
+
+/* Long-form text: articles and the privacy policy. */
+@utility prose {
+  max-width: 42rem;
+
+  & > * + * {
+    margin-top: 1.25rem;
+  }
+
+  & h2 {
+    font-size: 1.5rem;
+    line-height: 1.25;
+    margin-top: 3rem;
+  }
+
+  & h3 {
+    font-size: 1.2rem;
+    line-height: 1.3;
+    margin-top: 2rem;
+  }
+
+  & ul,
+  & ol {
+    padding-left: 1.25rem;
+    list-style: disc;
+  }
+
+  & ol {
+    list-style: decimal;
+  }
+
+  & li + li {
+    margin-top: 0.5rem;
+  }
+
+  & li::marker {
+    color: var(--color-accent);
+  }
+
+  & strong {
+    color: var(--color-primary);
+  }
+}
+
+/* The forecast line draws once on load. Without motion it is simply there. */
+@media (prefers-reduced-motion: no-preference) {
+  .motif-line {
+    stroke-dasharray: 1;
+    animation: motif-draw 1.6s cubic-bezier(0.3, 0, 0.1, 1) both;
+  }
+
+  .motif-fan {
+    animation: motif-fade 0.8s 1.2s ease-out both;
+  }
+}
+
+@keyframes motif-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes motif-fade {
+  from {
+    opacity: 0;
+  }
+}
