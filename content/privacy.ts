@@ -40,7 +40,7 @@ export const privacy: {
       title: "Service providers",
       paragraphs: [
         "We use service providers to run this website and deliver messages: Cloudflare for hosting and Resend for email delivery. They may process information outside Canada, where it is subject to the laws of that country.",
-        "If you follow a link to our booking page, the booking provider’s own privacy policy applies.",
+        "Our booking page is provided by Google Calendar. If you use it, Google’s own privacy policy applies.",
       ],
     },
     {
