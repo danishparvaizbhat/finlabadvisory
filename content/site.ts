@@ -3,11 +3,11 @@ export const site = {
   url: "https://finlabadvisory.com",
   tagline: "Fractional CFO and financial advisory",
   description:
-    "Fractional CFO and financial advisory for owner-led and PE-backed companies. Based in Oakville, Ontario, serving the Greater Toronto Area and remote clients.",
+    "Fractional CFO and financial advisory for owner-led and PE-backed companies. Based in Oakville, Ontario, serving Canada, the USA and remote clients.",
   locality: "Oakville",
   region: "Ontario",
-  location: "Oakville, Ontario",
-  serviceArea: "Serving the Greater Toronto Area and remote clients",
+  location: "Based in Oakville, Ontario",
+  serviceArea: "Serving Canada, USA and remote clients",
 } as const;
 
 export type NavItem = { label: string; href: string };
@@ -25,7 +25,7 @@ export const legalNav: readonly NavItem[] = [{ label: "Privacy policy", href: "/
 export const pages = {
   home: {
     path: "/",
-    title: "Fractional CFO in Oakville and the GTA",
+    title: "Fractional CFO for Canada and the USA",
     description: site.description,
     ogTitle: "Senior finance leadership, without the full-time hire",
   },
@@ -54,7 +54,7 @@ export const pages = {
     path: "/contact",
     title: "Book a consultation",
     description:
-      "Tell FinLab Advisory what you need help with. Based in Oakville, Ontario, serving the Greater Toronto Area and remote clients.",
+      "Tell FinLab Advisory what you need help with. Based in Oakville, Ontario, serving Canada, the USA and remote clients.",
     ogTitle: "Tell us what you need to see more clearly",
   },
   privacy: {

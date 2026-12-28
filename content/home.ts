@@ -115,7 +115,7 @@ export const faqs: readonly Faq[] = [
   {
     question: "Do you work on site or remotely?",
     answer:
-      "Mainly remotely, with on-site visits by arrangement. The practice is based in Oakville, Ontario, and serves companies across the Greater Toronto Area and remote clients elsewhere.",
+      "Mainly remotely, with on-site visits by arrangement. The practice is based in Oakville, Ontario, and serves companies in Canada and the USA, and remote clients elsewhere.",
   },
   {
     question: "Do you provide audits, tax filing or investment advice?",

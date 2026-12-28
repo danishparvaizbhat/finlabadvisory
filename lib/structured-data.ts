@@ -24,7 +24,7 @@ export const professionalService = {
   logo: `${site.url}/logo.png`,
   image: `${site.url}/og/home`,
   address,
-  areaServed: { "@type": "AdministrativeArea", name: "Greater Toronto Area" },
+  areaServed: ["Canada", "United States"].map((name) => ({ "@type": "Country", name })),
   founder: { "@id": personId },
   knowsAbout: industries.items,
   hasOfferCatalog: {
