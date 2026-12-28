@@ -49,8 +49,7 @@ export const about = {
         name: "ERP and accounting systems worked with",
         tools: ["SAP", "Oracle ERP", "NetSuite", "Microsoft Dynamics", "QuickBooks", "Sage"],
         work: [
-          "Led and co-led ERP implementations",
-          "Represented finance on ERP projects",
+          "Led, co-led or represented finance on Oracle ERP, NetSuite and Microsoft Dynamics implementations",
           "Built reporting from ERP data",
           "Ran month-end close and accounting",
         ],
