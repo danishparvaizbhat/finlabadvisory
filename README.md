@@ -12,7 +12,7 @@ cp .env.example .env.local
 npm run dev
 ```
 
-Open http://localhost:3000. Development mode shows draft articles and dashed TODO notes. Production hides both.
+Open http://localhost:3000. Development mode shows draft articles and dashed setup notes. Production hides both.
 
 | Command | What it does |
 | --- | --- |
@@ -28,7 +28,7 @@ If OneDrive slows installs or locks files, move the project outside OneDrive, fo
 
 ## Editing content
 
-Search the project for `TODO` to find everything still waiting on a decision.
+Text and settings live in these files:
 
 | To change | Edit |
 | --- | --- |
@@ -55,7 +55,7 @@ Replace `assets/danish-parvaiz.jpg` with a portrait photo in 4:5 shape, ideally 
 
 ### Publish the privacy policy
 
-After legal review, complete the bracketed TODOs in `content/privacy.ts`, set `lastUpdated`, and change `draft` to `false`. That removes the banner, allows indexing and adds the page to the sitemap.
+After legal review, update the wording in `content/privacy.ts`, set `lastUpdated`, and change `draft` to `false`. That removes the banner, allows indexing and adds the page to the sitemap.
 
 ### Change colours or add a logo
 

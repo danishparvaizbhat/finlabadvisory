@@ -1,5 +1,5 @@
 /**
- * DRAFT. Danish must have this reviewed by a lawyer before launch.
+ * Shown with a draft banner until legal review is complete.
  * Set `draft` to false after review: that removes the banner, allows indexing
  * and adds the page to the sitemap.
  */
@@ -10,7 +10,7 @@ export const privacy: {
   sections: readonly { title: string; paragraphs: readonly string[]; list?: readonly string[] }[];
 } = {
   draft: true,
-  lastUpdated: "[TODO: date of legal approval]",
+  lastUpdated: "Not yet in effect",
   intro:
     "This policy explains what information FinLab Advisory collects through finlabadvisory.com, why we collect it, and the choices you have.",
   sections: [
@@ -40,13 +40,13 @@ export const privacy: {
       title: "Service providers",
       paragraphs: [
         "We use service providers to run this website and deliver messages: Vercel for hosting and Resend for email delivery. They may process information outside Canada, where it is subject to the laws of that country.",
-        "If you follow a link to our booking page, the booking provider’s own privacy policy applies. [TODO: name the booking provider]",
+        "If you follow a link to our booking page, the booking provider’s own privacy policy applies.",
       ],
     },
     {
       title: "How long we keep it",
       paragraphs: [
-        "We keep enquiries only as long as we need them to respond and to meet legal and business requirements. [TODO: confirm retention period]",
+        "We keep enquiries only as long as we need them to respond and to meet legal and business requirements.",
       ],
     },
     {
@@ -58,7 +58,7 @@ export const privacy: {
     {
       title: "Contact",
       paragraphs: [
-        "For privacy questions, use the contact form on this website. [TODO: name the person responsible for privacy and a contact email address]",
+        "For privacy questions, use the contact form on this website.",
       ],
     },
   ],

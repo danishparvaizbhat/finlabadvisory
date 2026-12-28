@@ -34,7 +34,6 @@ export const servicesIntro = {
   body: "Start with the gap that costs you most. Add or reduce support as the business changes.",
 };
 
-// TODO(Danish): confirm that this matches the AI work you offer.
 export const aiInFinance = {
   title: "AI in finance, put to work carefully",
   body: "AI tools can take on much of the repetitive work in accounting and reporting. We help you choose where to use them, connect them to the systems you already run, and keep the numbers reliable.",
@@ -56,7 +55,6 @@ export const aiInFinance = {
   link: { label: "See what is included", href: "/services#ai-finance" },
 };
 
-// TODO(Danish): confirm that these steps match how you run an engagement.
 export const process = {
   title: "How it works",
   steps: [
@@ -93,7 +91,6 @@ export const founderIntro = {
 
 export type Faq = { question: string; answer: string };
 
-// TODO(Danish): review these answers. They are also published as FAQ structured data.
 export const faqs: readonly Faq[] = [
   {
     question: "What is a fractional CFO?",

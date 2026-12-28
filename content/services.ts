@@ -17,7 +17,6 @@ export type Service = {
   deliverables: readonly string[];
 };
 
-// TODO(Danish): confirm that the scope and deliverables below match what you offer.
 export const services: readonly Service[] = [
   {
     id: "fractional-cfo",

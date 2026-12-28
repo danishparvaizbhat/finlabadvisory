@@ -11,7 +11,7 @@ export const founder: {
   name: "Danish Parvaiz",
   role: "Principal, FinLab Advisory",
   headshot,
-  linkedIn: null, // TODO(Danish): supply your LinkedIn profile address, if you want it linked.
+  linkedIn: null,
 };
 
 export const about = {
@@ -35,14 +35,12 @@ export const about = {
   },
   credentials: {
     title: "Credentials",
-    // TODO(Danish): confirm the body that issued your CMA and how it must be shown in Ontario.
     items: [
       { name: "CMA", detail: "Professional designation" },
       { name: "MBA", detail: "University of Kent" },
       { name: "IFRS Diploma", detail: "EY/ACCA" },
     ],
   },
-  // Facts confirmed by Danish on 2026-12-27.
   technology: {
     title: "ERP and AI experience",
     body: "Danish has worked with finance systems from both sides: putting them in, and relying on them to close the books and report.",
@@ -69,7 +67,6 @@ export const about = {
       },
     ],
   },
-  // TODO(Danish): confirm that this reflects how you work.
   approach: {
     title: "Approach",
     items: [
