@@ -16,7 +16,7 @@ export const founder: {
 
 export const about = {
   title: "Finance leadership from someone who has done each of the jobs.",
-  lead: "Danish Parvaiz leads FinLab Advisory, a fractional CFO and financial advisory practice in Oakville, Ontario.",
+  lead: "Danish Parvaiz leads FinLab Advisory, a fractional CFO and financial advisory practice.",
   background: {
     title: "Background",
     paragraphs: [
