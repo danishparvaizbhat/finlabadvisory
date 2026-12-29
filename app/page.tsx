@@ -37,7 +37,7 @@ export default function HomePage() {
             </div>
           </div>
           <p className="mt-8 text-base text-muted">
-            {site.location}. {site.serviceArea}.
+            {site.serviceArea}.
           </p>
         </div>
         <ChartMotif className="mt-6 h-48 border-b border-primary md:h-72 xl:h-80 2xl:h-[22vw]" />
