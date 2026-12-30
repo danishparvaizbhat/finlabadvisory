@@ -24,7 +24,17 @@ export type Article = {
  *   load: () => import("./your-article.mdx"),
  * }
  */
-const articles: readonly Article[] = [];
+const articles: readonly Article[] = [
+  {
+    slug: "when-you-need-a-fractional-cfo",
+    title: "When does a company need a fractional CFO?",
+    description: "Five signs that your company has outgrown its current finance setup, and what to ask before you hire.",
+    date: "2026-12-29",
+    topic: "Finance leadership",
+    draft: false,
+    load: () => import("./when-you-need-a-fractional-cfo.mdx"),
+  },
+];
 
 const showDrafts = process.env.NODE_ENV !== "production";
 

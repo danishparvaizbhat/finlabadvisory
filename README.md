@@ -51,7 +51,7 @@ While nothing is published, the Insights page is marked `noindex` and left out o
 
 ### Change the headshot
 
-Replace `assets/danish-parvaiz.jpg` with a portrait photo in 4:5 shape, ideally at least 1000 x 1250 px. The current one is 631 x 789 px.
+Replace `assets/danish-parvaiz.jpg` with a portrait photo in 4:5 shape, ideally at least 1000 x 1250 px. The current one is 1003 x 1254 px.
 
 ### Publish the privacy policy
 
