@@ -1,11 +1,12 @@
 import Link from "next/link";
 import { BookingButton } from "@/components/button-link";
-import { ChartMotif } from "@/components/chart-motif";
+import { CashExplorer } from "@/components/cash-explorer";
 import { FinalCta } from "@/components/final-cta";
+import { HeroChart } from "@/components/hero-chart";
 import { JsonLd } from "@/components/json-ld";
 import { Portrait } from "@/components/portrait";
 import { ServiceGlyph } from "@/components/service-glyph";
-import { aiInFinance, faqs, founderIntro, hero, industries, problems, process, servicesIntro } from "@/content/home";
+import { aiInFinance, cashExplorer, faqs, founderIntro, hero, industries, problems, process, servicesIntro } from "@/content/home";
 import { services } from "@/content/services";
 import { site } from "@/content/site";
 import { pageMetadata } from "@/lib/metadata";
@@ -40,7 +41,7 @@ export default function HomePage() {
             {site.serviceArea}.
           </p>
         </div>
-        <ChartMotif className="mt-6 h-48 border-b border-primary md:h-72 xl:h-80 2xl:h-[22vw]" />
+        <HeroChart className="mt-6 h-48 border-b border-primary md:h-72 xl:h-80 2xl:h-[22vw]" />
       </section>
 
       <section aria-labelledby="problems-title" className="section">
@@ -62,7 +63,21 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section aria-labelledby="services-title" className="section border-t border-border bg-surface">
+      <section aria-labelledby="cash-title" className="on-dark section bg-primary-dark text-muted-on-dark">
+        <div className="shell">
+          <h2 id="cash-title" className="max-w-2xl text-title">
+            {cashExplorer.title}
+          </h2>
+          <p className="mt-5 max-w-2xl text-xl">{cashExplorer.body}</p>
+          <CashExplorer />
+          <div className="mt-10 flex flex-wrap items-center gap-x-10 gap-y-6">
+            <BookingButton variant="light" />
+            <p className="max-w-xl text-base">{cashExplorer.note}</p>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="services-title" className="section bg-surface">
         <div className="shell">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <div>

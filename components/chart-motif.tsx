@@ -2,12 +2,12 @@
  * Signature visual: bars that become a range of possible futures.
  * It is decorative. The shapes are not data, so there are no labels or values.
  */
-const bars = [41, 52, 46, 62, 56, 73, 67, 85, 78, 97, 91, 109];
-const forecastBars = [118, 125, 134, 143, 154, 162];
+export const bars = [41, 52, 46, 62, 56, 73, 67, 85, 78, 97, 91, 109];
+export const forecastBars = [118, 125, 134, 143, 154, 162];
 
 const STEP = 66;
-const BASE = 360;
-const x = (index: number) => 24 + index * STEP;
+export const BASE = 360;
+export const x = (index: number) => 24 + index * STEP;
 
 const line = "M0 312 C 90 297, 130 307, 210 291 S 350 273, 430 266 S 600 241, 680 227 S 760 213, 800 203";
 

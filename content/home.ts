@@ -29,6 +29,27 @@ export const problems = {
   ],
 };
 
+export const cashExplorer = {
+  title: "See a cash problem before it arrives",
+  body: "Move the sliders and watch 13 weeks of cash respond. A forecast built on your own numbers lets you test a decision before you make it.",
+  sliders: {
+    delay: "Customers pay later by",
+    sales: "Weekly sales change by",
+    hires: "New hires",
+  },
+  /** Where the sliders sit when the page opens. */
+  start: { delayWeeks: 2, salesChange: 10, hires: 1 },
+  reset: "Reset to the current plan",
+  note: "This is a simplified example of a made-up company, not advice. Nothing you change here is saved or sent.",
+  messages: {
+    short: (week: number) =>
+      `Cash runs out in week ${week}. Seen today, that leaves time to collect sooner, delay a cost or arrange financing.`,
+    growth: "Higher sales use cash first. The costs come now, and customers pay weeks later.",
+    tight: "Cash stays positive, but there is little room for a surprise.",
+    steady: "Cash stays comfortable in this scenario. Try a late payment or a few new hires.",
+  },
+};
+
 export const servicesIntro = {
   title: "How we help",
   body: "Start with the gap that costs you most. Add or reduce support as the business changes.",
