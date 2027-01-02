@@ -93,7 +93,24 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section aria-labelledby="ai-title" className="section border-t border-border">
+      <section aria-labelledby="founder-title" className="section border-t border-border">
+        <div className="shell grid items-center gap-10 md:grid-cols-[minmax(0,18rem)_1fr] lg:gap-20">
+          <div className="max-w-60 md:max-w-none">
+            <Portrait sizes="(min-width: 768px) 306px, 255px" />
+          </div>
+          <div className="max-w-2xl">
+            <h2 id="founder-title" className="text-title">
+              {founderIntro.title}
+            </h2>
+            <p className="mt-5 mb-6 text-xl">{founderIntro.body}</p>
+            <Link href={founderIntro.link.href} className="text-link">
+              {founderIntro.link.label}
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="ai-title" className="section border-t border-border bg-surface">
         <div className="shell grid gap-12 lg:grid-cols-[1fr_1.5fr] lg:gap-20">
           <div>
             <h2 id="ai-title" className="text-title">
@@ -105,7 +122,7 @@ export default function HomePage() {
             </Link>
           </div>
           <div>
-            <div className="flex flex-col gap-6 border-t-4 border-accent bg-surface p-6 sm:flex-row sm:items-center sm:gap-10 md:p-8">
+            <div className="flex flex-col gap-6 border-t-4 border-accent bg-background p-6 sm:flex-row sm:items-center sm:gap-10 md:p-8">
               <ServiceGlyph id="ai-finance" className="h-24 w-40 shrink-0" />
               <p className="font-display text-2xl leading-snug font-semibold text-primary">{aiInFinance.control}</p>
             </div>
@@ -121,7 +138,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section aria-labelledby="process-title" className="section border-t border-border bg-surface">
+      <section aria-labelledby="process-title" className="section border-t border-border">
         <div className="shell">
           <h2 id="process-title" className="text-title">
             {process.title}
@@ -158,23 +175,6 @@ export default function HomePage() {
               </li>
             ))}
           </ul>
-        </div>
-      </section>
-
-      <section aria-labelledby="founder-title" className="section">
-        <div className="shell grid items-center gap-10 md:grid-cols-[minmax(0,18rem)_1fr] lg:gap-20">
-          <div className="max-w-60 md:max-w-none">
-            <Portrait sizes="(min-width: 768px) 306px, 255px" />
-          </div>
-          <div className="max-w-2xl">
-            <h2 id="founder-title" className="text-title">
-              {founderIntro.title}
-            </h2>
-            <p className="mt-5 mb-6 text-xl">{founderIntro.body}</p>
-            <Link href={founderIntro.link.href} className="text-link">
-              {founderIntro.link.label}
-            </Link>
-          </div>
         </div>
       </section>
 
